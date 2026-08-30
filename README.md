@@ -1,3 +1,5 @@
+
+
 <h1>CSSHórus</h1>
 <h3>CSS Library for responsive and mobile websites</h3>
 ==========================================
@@ -8,6 +10,7 @@
 * Version:   2.1.0
 * Website:   <http://csshor.us>
 * Twitter:   <http://twitter.com/firminoweb>
+* License:   MIT
 
 * Old version (1.0.3): <https://github.com/firminoweb/csshorus/tree/csshorus-1.0.3>
 
